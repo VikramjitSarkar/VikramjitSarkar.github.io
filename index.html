@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IamVikramjit · Local AI Lab</title>
-<meta name="description" content="I test local AI on real laptops: MacBook Pro M5 32GB, M1 8GB, RTX 4080 and RTX 4050. Real tokens per second, real crashes, no sponsors.">
+<title>Vikramjit Sarkar · Creator of V AI</title>
+<meta name="description" content="I created V AI, a coding AI that runs on your own PC, and Vikram-MTP, which makes it write faster. Free downloads, honest tests and local AI videos.">
 <meta name="theme-color" content="#16100d">
 <link rel="canonical" href="https://vikramjitsarkar.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="IamVikramjit · I test local AI on real laptops">
-<meta property="og:description" content="Real models, real tokens per second, real crashes. Honest local AI tests on a MacBook Pro M5 32GB, M1 8GB and RTX GPUs.">
+<meta property="og:title" content="Vikramjit Sarkar · Creator of V AI">
+<meta property="og:description" content="V AI is a coding AI that runs on your own PC. Free to download. Plus Vikram-MTP and honest local AI tests.">
 <meta property="og:url" content="https://vikramjitsarkar.github.io/">
 <meta property="og:image" content="https://vikramjitsarkar.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,10 +18,10 @@
 <script type="application/ld+json">
 { "@context": "https://schema.org", "@graph": [
   { "@type": "WebSite", "@id": "https://vikramjitsarkar.github.io/#site", "url": "https://vikramjitsarkar.github.io/", "name": "IamVikramjit · Local AI Lab", "publisher": { "@id": "https://vikramjitsarkar.github.io/#me" } },
-  { "@type": "Person", "@id": "https://vikramjitsarkar.github.io/#me", "name": "Vikramjit Sarkar", "alternateName": "IamVikramjit", "jobTitle": "Developer and tech creator",
+  { "@type": "Person", "@id": "https://vikramjitsarkar.github.io/#me", "name": "Vikramjit Sarkar", "alternateName": "IamVikramjit", "jobTitle": "Software developer, creator of V AI",
     "url": "https://vikramjitsarkar.github.io/", "image": "https://vikramjitsarkar.github.io/portrait_arms.png",
-    "sameAs": ["https://www.youtube.com/@IamVikramjit", "https://www.instagram.com/iam.vikramjit/", "https://x.com/VikramjitSarkar", "https://www.facebook.com/IamVikramjit", "https://github.com/VikramjitSarkar"],
-    "knowsAbout": ["Local LLMs", "Apple Silicon", "MLX", "LM Studio", "Qwen", "Gemma", "AI coding agents", "GPU benchmarks"] } ] }
+    "sameAs": ["https://www.youtube.com/@IamVikramjit", "https://www.instagram.com/iam.vikramjit/", "https://x.com/VikramjitSarkar", "https://www.facebook.com/IamVikramjit", "https://github.com/VikramjitSarkar", "https://huggingface.co/bikramjitsarkar"],
+    "knowsAbout": ["V AI", "Vikram-MTP", "Local LLMs", "Apple Silicon", "MLX", "LM Studio", "Qwen", "Gemma", "AI coding agents", "GPU benchmarks"] } ] }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,7 +70,7 @@
            background: rgba(245,235,221,.04); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: border-color .2s, background .2s; white-space: nowrap; }
   .ghost:hover { border-color: rgba(255,210,168,.4); background: rgba(224,145,90,.08); }
 
-  #hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 110px 0 80px; }
+  #hero { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 110px 0 80px; }
   .hero-text { max-width: min(600px, 48vw); }
   .tag { display: inline-flex; gap: 10px; align-items: center; font: 600 13px "JetBrains Mono", monospace; color: var(--copper-hi);
          border: 1px solid rgba(255,210,168,.28); background: rgba(224,145,90,.08); padding: 7px 14px; border-radius: 99px; margin-bottom: 28px; }
@@ -194,6 +194,12 @@
   .test .when { margin-top: auto; font: 600 12px "JetBrains Mono"; color: var(--copper-hi); }
   .test::after { content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(224,145,90,.25), transparent 70%); }
 
+  #v-ai .stats { grid-template-columns: repeat(4, 1fr); }
+  #v-ai .stat strong { font-size: 44px; white-space: nowrap; }
+  .mtp { margin: 34px 0 30px; padding: 28px 30px; border-radius: 20px; background: var(--panel); border: 1px solid var(--line); }
+  .mtp h3 { font-size: 26px; margin-bottom: 8px; } .mtp p { color: var(--soft); font-size: 18px; line-height: 1.5; max-width: 72ch; }
+  @media (max-width: 1000px) { #v-ai .stats { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 460px) { #v-ai .stats { grid-template-columns: 1fr; } }
   .vids { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 56px; }
   .vid { border-radius: 20px; overflow: hidden; background: var(--panel); border: 1px solid var(--line); transition: transform .3s, border-color .3s; }
   .vid:hover { transform: translateY(-8px) rotate(-.6deg); border-color: rgba(224,145,90,.5); }
@@ -277,24 +283,39 @@
 
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#hero"><i></i>IamVikramjit <small>LOCAL AI LAB</small></a>
-  <div class="links"><a href="#crash">The crash</a><a href="#about">About</a><a href="#machines">Machines</a><a href="#models">Will it run?</a><a href="#numbers">Numbers</a><a href="videos/">Videos</a><a href="#instagram">Instagram</a><a href="work-with-me/">Work with me</a></div>
+  <div class="links"><a href="#v-ai">V AI</a><a href="#about">About</a><a href="#machines">Machines</a><a href="#models">Will it run?</a><a href="#numbers">Numbers</a><a href="videos/">Videos</a><a href="#instagram">Instagram</a><a href="work-with-me/">Work with me</a></div>
   <a class="btn" href="https://www.youtube.com/@IamVikramjit?sub_confirmation=1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg><span>Subscribe</span></a>
 </div></nav>
 
 <main>
 <header id="hero"><div class="wrap">
   <div class="hero-text">
-    <p class="tag reveal-in">● LIVE · MacBook Pro M5 · 32 GB</p>
-    <h1 id="h1"><span class="line"><span class="w"><span>I</span></span> <span class="w"><span>test</span></span> <span class="w"><span class="glow">local</span></span> <span class="w"><span class="glow">AI</span></span></span>
-      <span class="line"><span class="w"><span>on</span></span> <span class="w"><span>the</span></span> <span class="w"><span>laptop</span></span></span>
-      <span class="line"><span class="w"><span>on</span></span> <span class="w"><span>your</span></span> <span class="w"><span>desk.</span></span></span></h1>
-    <p class="lede reveal-in">Real models. Real tokens per second. Real crashes. No sponsors, just honest numbers before you spend money.</p>
+    <p class="tag reveal-in">● V AI · 35B · free to download</p>
+    <h1 id="h1"><span class="line"><span class="w"><span>I</span></span> <span class="w"><span>created</span></span> <span class="w"><span class="glow">V</span></span> <span class="w"><span class="glow">AI,</span></span></span>
+      <span class="line"><span class="w"><span>a</span></span> <span class="w"><span>coding</span></span> <span class="w"><span>AI</span></span> <span class="w"><span>for</span></span></span>
+      <span class="line"><span class="w"><span>your</span></span> <span class="w"><span>own</span></span> <span class="w"><span>PC.</span></span></span></h1>
+    <p class="lede reveal-in">It writes code, works with your tools and reads images. No account, no monthly fee, and your code stays on your machine.</p>
     <div class="ctas reveal-in">
-      <a class="btn" href="https://www.youtube.com/@IamVikramjit?sub_confirmation=1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>Watch the tests</a>
-      <a class="ghost" href="#crash">Scroll: watch it crash ↓</a>
+      <a class="btn" href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF">Download V AI</a>
+      <a class="ghost" href="#v-ai">See what it made ↓</a>
     </div>
   </div>
 </div><div class="scroll-hint"><i></i>scroll</div></header>
+
+<section class="sec solid-bg" id="v-ai"><div class="wrap">
+  <p class="kicker reveal">// MY AI MODELS</p>
+  <h2 class="reveal">What V AI made.</h2>
+  <p class="sec-lede reveal">Each one came from a single prompt, on the first try, with no edits.</p>
+  <div class="vids"><a class="vid reveal" href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF/tree/main/demos"><div class="th"><img src="v-ai/game.webp" width="900" height="562" alt="Star Courier, a space arcade game made by V AI" loading="lazy"></div><div class="t"><h3>Space game</h3><p>Made in 35 seconds</p></div></a><a class="vid reveal" href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF/tree/main/demos"><div class="th"><img src="v-ai/island.webp" width="900" height="562" alt="A 3D floating island at sunset made by V AI" loading="lazy"></div><div class="t"><h3>3D floating island</h3><p>Made in 47 seconds</p></div></a><a class="vid reveal" href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF/tree/main/demos"><div class="th"><img src="v-ai/budget.webp" width="900" height="562" alt="A budget app with charts made by V AI" loading="lazy"></div><div class="t"><h3>Budget app</h3><p>Made in 47 seconds</p></div></a></div>
+  <div class="stats">
+    <div class="stat reveal"><strong>127 / 160</strong><span>coding tasks solved. Its base model solved 122</span></div>
+    <div class="stat reveal"><strong>20 / 20</strong><span>bugs fixed in a real app. Its base model fixed 19</span></div>
+    <div class="stat reveal"><strong>187</strong><span>tokens per second with Vikram-MTP, 178 without it</span></div>
+    <div class="stat reveal"><strong>16 GB</strong><span>graphics card, with 32 GB of RAM, is what I run it on</span></div>
+  </div>
+  <div class="mtp reveal"><h3>Vikram-MTP</h3><p>My 1 GB helper file for 16 GB graphics cards. It guesses the next words, the main model checks every guess, and the text comes out faster. In my code test it took the base model from 87 to 168 tokens per second.</p></div>
+  <div class="ctas reveal"><a class="btn" href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF">Download V AI</a><a class="ghost" href="https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF">Download Vikram-MTP</a><a class="ghost" href="https://github.com/VikramjitSarkar/vikram-mtp">Commands and results</a></div>
+</div></section>
 
 <section id="crash"><div class="pin"><div class="wrap"><div class="crash-text">
   <p class="kicker">// THE NIGHT IT CRASHED</p>
@@ -315,19 +336,19 @@
   <div class="portrait" id="portrait">
     <div class="disc"></div>
     <img src="portrait_arms.webp" width="1122" height="1402" loading="lazy" alt="Vikramjit in a navy suit, arms crossed, smiling">
-    <div class="float" style="left:0;top:22%">tok/s <b>80.5</b></div>
+    <div class="float" style="left:0;top:22%">V AI <b>187 tok/s</b></div>
     <div class="float" style="right:0;top:42%">RAM <b>31/32 GB</b></div>
-    <div class="float" style="left:4%;bottom:14%">tests <b>10 queued</b></div>
+    <div class="float" style="left:4%;bottom:14%">made <b>V AI</b></div>
   </div>
   <div>
-    <p class="kicker reveal">// WHO'S TESTING</p>
+    <p class="kicker reveal">// WHO MADE IT</p>
     <h2 class="reveal">Hi, I'm Vikramjit.</h2>
-    <p class="big reveal">I'm a developer. I buy the laptops, run the models, and show you the real numbers. <span>Including the nights when it all goes wrong.</span></p>
-    <div class="ctas reveal"><a class="ghost" href="https://www.youtube.com/@IamVikramjit">YouTube · IamVikramjit</a><a class="ghost" href="https://www.instagram.com/iam.vikramjit/">Instagram</a><a class="ghost" href="https://x.com/VikramjitSarkar">X</a><a class="ghost" href="https://www.facebook.com/IamVikramjit">Facebook</a><a class="ghost" href="videos/">All videos</a></div>
+    <p class="big reveal">I'm a software developer. I created V AI and Vikram-MTP, and I build apps, games and software. <span>I also test AI on real computers and show you the real numbers.</span></p>
+    <div class="ctas reveal"><a class="ghost" href="https://www.youtube.com/@IamVikramjit">YouTube · IamVikramjit</a><a class="ghost" href="https://github.com/VikramjitSarkar">GitHub</a><a class="ghost" href="https://huggingface.co/bikramjitsarkar">Hugging Face</a><a class="ghost" href="https://www.instagram.com/iam.vikramjit/">Instagram</a><a class="ghost" href="https://x.com/VikramjitSarkar">X</a><a class="ghost" href="https://www.facebook.com/IamVikramjit">Facebook</a><a class="ghost" href="videos/">All videos</a><a class="ghost" href="https://buymeacoffee.com/bikramjitsk">Buy me a coffee</a></div>
     <div class="stats">
       <div class="stat reveal"><strong data-count="1000" data-suffix="+">0</strong><span>subscribers</span></div>
       <div class="stat reveal"><strong data-count="4">0</strong><span>real machines, no cloud</span></div>
-      <div class="stat reveal"><strong data-count="80">0</strong><span>tok/s, fastest run (RTX 4080)</span></div>
+      <div class="stat reveal"><strong data-count="187">0</strong><span>tok/s, V AI on an RTX 4080 SUPER</span></div>
       <div class="stat reveal"><strong data-count="82" data-suffix=" min">0</strong><span>longest a model "thought"</span></div>
     </div>
   </div>
@@ -408,7 +429,7 @@
 </div></section>
 
 <section id="tests"><div class="pin">
-  <div class="wrap"><p class="kicker">// LOCAL AI LAB · STARTS 26 OCT</p><h2 style="margin-bottom:0">Ten tests. Starting 26 October.</h2></div>
+  <div class="wrap"><p class="kicker">// LOCAL AI LAB</p><h2 style="margin-bottom:0">Ten questions I test.</h2></div>
   <div class="rail" id="rail">
     <div class="test"><span class="no">01</span><h3>Old Mac vs new Mac</h3><p>M1 8GB against M5 32GB. Same model, same prompt.</p><span class="when">TEST #1</span></div>
     <div class="test"><span class="no">02</span><h3>The 82-minute loop</h3><p>Why a 27B model thought for 82 minutes and wrote zero code.</p><span class="when">TEST #2</span></div>
@@ -426,11 +447,11 @@
 <section class="sec solid-bg" id="videos"><div class="wrap">
   <p class="kicker reveal">// NEWEST TESTS</p>
   <h2 class="reveal">Fresh from the lab.</h2>
-  <div class="vids"><a class="vid reveal" href="videos/why-your-mac-crashes-running-local-ai-its-not-the-model/"><div class="th"><img src="https://i.ytimg.com/vi/fD8KuCMvtBU/hqdefault.jpg" alt="Thumbnail: Why Your Mac Crashes Running Local AI (It's Not the Model)" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>Why Your Mac Crashes Running Local AI (It's Not the Model)</h3><p>27 Oct 2026</p></div></a><a class="vid reveal" href="videos/i-ran-a-35b-ai-model-on-a-16gb-gpu-it-shouldnt-fit/"><div class="th"><img src="https://i.ytimg.com/vi/ZypAda9_w-c/hqdefault.jpg" alt="Thumbnail: I Ran a 35B AI Model on a 16GB GPU. It Shouldn't Fit." loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>I Ran a 35B AI Model on a 16GB GPU. It Shouldn't Fit.</h3><p>27 Oct 2026</p></div></a><a class="vid reveal" href="videos/how-to-run-local-ai-coding-on-mac-for-free-opencode-lm-studio/"><div class="th"><img src="https://i.ytimg.com/vi/AznjSh5IHFs/hqdefault.jpg" alt="Thumbnail: How to Run Local AI Coding on Mac for Free (OpenCode + LM Studio + Qwen)" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>How to Run Local AI Coding on Mac for Free (OpenCode + LM Studio + Qwen)</h3><p>18 Oct 2026</p></div></a></div>
+  <div class="vids"><a class="vid reveal" href="https://www.youtube.com/watch?v=GrZpCXiiq4Q"><div class="th"><img src="https://i.ytimg.com/vi/GrZpCXiiq4Q/hqdefault.jpg" alt="Thumbnail: Neutrino 2 vs Qwen 4 35B | Can a 4.8GB LLM Replace It? The Honest Truth" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>Neutrino 2 vs Qwen 4 35B | Can a 4.8GB LLM Replace It? The Honest Truth</h3><p>26 Dec 2026</p></div></a><a class="vid reveal" href="https://www.youtube.com/watch?v=WogT46e8h3U"><div class="th"><img src="https://i.ytimg.com/vi/WogT46e8h3U/hqdefault.jpg" alt="Thumbnail: How to Run Claude Code FREE With Qwen 4 | The Honest Truth" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>How to Run Claude Code FREE With Qwen 4 | The Honest Truth</h3><p>25 Dec 2026</p></div></a><a class="vid reveal" href="https://www.youtube.com/watch?v=gzEgMEf-6t4"><div class="th"><img src="https://i.ytimg.com/vi/gzEgMEf-6t4/hqdefault.jpg" alt="Thumbnail: I Tested NVIDIA Dory 2.0 on 8GB, 16GB and 32GB: The Honest Truth" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>I Tested NVIDIA Dory 2.0 on 8GB, 16GB and 32GB: The Honest Truth</h3><p>25 Dec 2026</p></div></a></div>
   <p class="kicker reveal" style="margin-top:56px">// START HERE</p>
   <h2 class="reveal">The videos people watch most.</h2>
   <div class="vids"><a class="vid reveal" href="videos/local-llm-vibe-coding-on-macbook-pro-m5-the-honest-truth-qwen-3/"><div class="th"><img src="https://i.ytimg.com/vi/HW0RPmkJMgE/hqdefault.jpg" alt="Thumbnail: Local LLM Vibe Coding on Macbook pro M5 — The Honest Truth Qwen 3.6 35B A3B + oMLX + continue dev" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>Local LLM Vibe Coding on Macbook pro M5 — The Honest Truth Qwen 3.6 35B A3B + oMLX + continue dev</h3><p>8,663 views</p></div></a><a class="vid reveal" href="videos/i-tested-gemma-4-12b-on-a-32gb-m5-coding-vision-full-stress-test/"><div class="th"><img src="https://i.ytimg.com/vi/GJT6LhpLsTs/hqdefault.jpg" alt="Thumbnail: I Tested Gemma 4 12B on a 32GB M5 — Coding, Vision, Full Stress Test" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>I Tested Gemma 4 12B on a 32GB M5 — Coding, Vision, Full Stress Test</h3><p>6,174 views</p></div></a><a class="vid reveal" href="videos/i-was-wrong-about-local-llm-vs-claude-on-m5-macbook-pro-tested/"><div class="th"><img src="https://i.ytimg.com/vi/ufPr1XpLRMY/hqdefault.jpg" alt="Thumbnail: I Was WRONG About Local LLM vs Claude on M5 macbook pro — TESTED | qwen 3.6 35b, 27b, and gtp oss" loading="lazy"><div class="play"><i></i></div></div><div class="t"><h3>I Was WRONG About Local LLM vs Claude on M5 macbook pro — TESTED | qwen 3.6 35b, 27b, and gtp oss</h3><p>3,450 views</p></div></a></div>
-  <div class="ctas reveal" style="margin-top:34px"><a class="btn" href="videos/">See all 26 tests + Shorts</a><a class="ghost" href="https://www.youtube.com/@IamVikramjit?sub_confirmation=1">Subscribe on YouTube</a></div>
+  <div class="ctas reveal" style="margin-top:34px"><a class="btn" href="videos/">See more tests</a><a class="ghost" href="https://www.youtube.com/@IamVikramjit?sub_confirmation=1">Subscribe on YouTube</a></div>
 </div></section>
 
 <section class="sec solid-bg" id="instagram"><div class="wrap">
@@ -464,8 +485,9 @@
   <p class="kicker">// DON'T MISS THE NEXT TEST</p>
   <h2>Watch the next test.</h2>
   <a class="btn" href="https://www.youtube.com/@IamVikramjit?sub_confirmation=1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>Subscribe on YouTube</a>
-  <div class="socials"><a class="ghost" href="https://www.instagram.com/iam.vikramjit/">Instagram · @iam.vikramjit</a><a class="ghost" href="https://x.com/VikramjitSarkar">X · @VikramjitSarkar</a><a class="ghost" href="https://www.facebook.com/IamVikramjit">Facebook · IamVikramjit</a><a class="ghost" href="videos/">All videos</a></div>
+  <div class="socials"><a class="ghost" href="https://www.instagram.com/iam.vikramjit/">Instagram · @iam.vikramjit</a><a class="ghost" href="https://x.com/VikramjitSarkar">X · @VikramjitSarkar</a><a class="ghost" href="https://www.facebook.com/IamVikramjit">Facebook · IamVikramjit</a><a class="ghost" href="videos/">All videos</a><a class="ghost" href="https://github.com/VikramjitSarkar">GitHub</a><a class="ghost" href="https://huggingface.co/bikramjitsarkar">Hugging Face</a><a class="ghost" href="https://buymeacoffee.com/bikramjitsk">Buy me a coffee</a></div>
   <p class="fine">Every number here is from my own runs. If yours differ, tell me your Mac and RAM in the comments.</p>
+  <p class="fine">Credits: V AI is fine-tuned from <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a> by the Qwen team (Apache 2.0). Vikram-MTP is made from the same model's MTP layer, using <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF">Unsloth's files</a>. Both run on <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>.</p>
 </div></footer>
 </main>
 
@@ -594,7 +616,7 @@ function labelTex(title, value, col, icon) {
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 const orbit = new THREE.Group(); me.add(orbit);
-const LABELS = [['Qwen 3.8 27B', '17.5', C.hi, 'qwen-color'], ['Gemma 4 E2B', '54 t/s', C.hi, 'gemma-bright'], ['Qwen 3.6 35B', '40 t/s', C.hi, 'qwen-color'], ['M5 RAM', '31/32', '#ff7a5c', 'apple-light'], ['oMLX restart', '7 s', C.hi]];
+const LABELS = [['V AI', '187 t/s', C.hi], ['Vikram-MTP', '1 GB', C.hi], ['Context', '1M', C.hi], ['Bugs fixed', '20/20', C.hi], ['Reads', 'images', C.hi]];
 const chips3d = LABELS.map(([a, v, c, ic]) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: labelTex(a, v, c, ic), transparent: true }));
   sp.scale.set(1.6, .353, 1); orbit.add(sp); return sp; });
 // redraw the labels once the logos have loaded
@@ -705,7 +727,8 @@ function frame() {
   photo.material.opacity = halo.material.opacity = 1 - hero * .92;
   ringM.material.opacity = .55 - hero * .5; ringM.rotation.z = t * .15;
   chips3d.forEach((sp, i) => { const a = t * .35 + i * Math.PI * 2 / chips3d.length;
-    sp.position.set(Math.cos(a) * (T ? 1.45 : 1.7), .6 + Math.sin(a * 1.3) * .9, Math.sin(a) * 1.3); sp.material.opacity = (1 - hero) * (.55 + (Math.sin(a) + 1) * .22); });
+    const front = clamp((Math.sin(a) + .25) * 2.2); // labels in front stay below the face
+    sp.position.set(Math.cos(a) * (T ? 1.45 : 1.7), lerp(.6 + Math.sin(a * 1.3) * .9, -.35 + Math.sin(a * 1.3) * .25, front), Math.sin(a) * 1.3); sp.material.opacity = (1 - hero) * (.55 + (Math.sin(a) + 1) * .22); });
 
   // laptop rises from below and opens as you scroll
   const rise = ease(clamp(S.hero * 1.25)), open = ease(clamp((S.hero - .35) / .55));
