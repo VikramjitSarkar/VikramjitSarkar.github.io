@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V AI, V AI Lite and V AI Mini: 35B coding AI by Vikramjit Sarkar</title>
+<meta name="description" content="V AI is a free 35B coding AI by Vikramjit (Bikramjit) Sarkar. V AI Lite and Mini are 2-bit, BitNet-style ternary hybrids of Qwen 4 35B. How they were trained, test results and downloads.">
+<link rel="canonical" href="https://vikramjitsarkar.github.io/v-ai/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="V AI, V AI Lite and V AI Mini by Vikramjit Sarkar">
+<meta property="og:description" content="A free 35B coding AI, trained at home. Lite and Mini run at 2 bits, BitNet style.">
+<meta property="og:url" content="https://vikramjitsarkar.github.io/v-ai/">
+<meta property="og:image" content="https://vikramjitsarkar.github.io/v-ai/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@VikramjitSarkar">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://vikramjitsarkar.github.io/#me","name":"Vikramjit Sarkar","alternateName":["Bikramjit Sarkar","Bikramjit (Vikramjit) Sarkar","IamVikramjit"],"jobTitle":"AI developer, creator of V AI","description":"Vikramjit Sarkar (Bikramjit Sarkar) is a software developer from Kolkata, India, and the creator of V AI and Vikram-MTP.","url":"https://vikramjitsarkar.github.io/","image":"https://vikramjitsarkar.github.io/portrait_arms.png","homeLocation":{"@type":"Place","name":"Kolkata, West Bengal, India"},"sameAs":["https://www.youtube.com/@IamVikramjit","https://huggingface.co/bikramjitsarkar","https://github.com/VikramjitSarkar","https://www.linkedin.com/in/bikramjit-sarkar-38b497265","https://x.com/VikramjitSarkar","https://www.instagram.com/iam.vikramjit/","https://buymeacoffee.com/vikramjit"]},
+{"@type":"SoftwareApplication","name":"V AI","alternateName":["V-AI-35B-A3B","V AI Lite","V AI Mini"],"applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","description":"A free 35B coding AI that runs on your own computer. V AI Lite and V AI Mini are trained 2-bit versions, a BitNet-style hybrid with the three ternary values plus a fourth one.","author":{"@id":"https://vikramjitsarkar.github.io/#me"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://vikramjitsarkar.github.io/v-ai/","downloadUrl":"https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF","image":"https://vikramjitsarkar.github.io/v-ai/banner.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+]}
+</script>
+<style>
+:root{--ink:#14211f;--soft:#4b5c59;--line:#d8e2df;--teal:#00796b;--tint:#eef6f4}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main,header,footer{max-width:820px;margin:0 auto;padding:0 22px}
+header{padding-top:20px;padding-bottom:20px}
+header a{color:var(--ink);text-decoration:none;font-weight:650}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.12;letter-spacing:-.02em;margin:18px 0 16px}
+h2{font-size:28px;line-height:1.25;letter-spacing:-.01em;margin:58px 0 12px}
+h3{font-size:20px;margin:28px 0 4px}
+p{margin:0 0 16px}
+a{color:var(--teal)}
+img{max-width:100%;height:auto;display:block}
+.pic{border:1px solid var(--line);border-radius:10px;margin:22px 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 30px}
+.btns a{background:var(--teal);color:#fff;text-decoration:none;font-weight:650;padding:12px 20px;border-radius:8px}
+.btns a+a{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 2px var(--teal)}
+.scroll{overflow-x:auto;margin:18px 0 22px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16.5px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+pre{background:var(--tint);padding:16px 18px;border-radius:8px;overflow-x:auto;font-size:15px;line-height:1.5}
+.me{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:start}
+.me img{border-radius:12px;background:var(--tint)}
+footer{color:var(--soft);font-size:15px;border-top:1px solid var(--line);margin-top:64px;padding-top:22px;padding-bottom:44px}
+@media(max-width:560px){.me{grid-template-columns:1fr}.me img{width:170px}}
+</style>
+</head>
+<body>
+<header><a href="../">Vikramjit Sarkar</a></header>
+<main>
+<h1>V AI, a coding AI I trained at home</h1>
+<p>V AI is a free 35B coding AI made by <strong>Vikramjit Sarkar</strong> (Bikramjit Sarkar). It writes code, fixes bugs, uses tools and reads images. It runs on your own computer, so there is no account, no monthly fee, and your code stays with you.</p>
+<p><strong>V AI Lite</strong> and <strong>V AI Mini</strong> are the small versions. They are trained to work with only 2 bits per weight, in the style of BitNet.</p>
+<div class="btns"><a href="https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF">Download V AI Lite</a><a href="https://huggingface.co/bikramjitsarkar/V-AI-Mini-Qwen4-35B-A3B-2bit-GGUF">Download V AI Mini</a></div>
+<img class="pic" src="banner.webp" width="1400" alt="V AI Lite, a coding AI trained to run at 2 bits: 6 times faster reading, 1.5 times faster coding and 45% smaller than V AI 4-bit on the same card">
+
+<h2>Which V AI should I download?</h2>
+<div class="scroll"><table>
+<tr><th>Model</th><th>Best for</th><th>Download</th><th>Coding tasks solved</th></tr>
+<tr><td><a href="https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF">V AI Lite</a></td><td>Speed and size together</td><td>17.9 GB</td><td>128 of 160</td></tr>
+<tr><td><a href="https://huggingface.co/bikramjitsarkar/V-AI-Mini-Qwen4-35B-A3B-2bit-GGUF">V AI Mini</a></td><td>The smallest download</td><td>15.0 GB</td><td>127 of 160</td></tr>
+<tr><td><a href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF">V AI 4-bit</a></td><td>Fixing bugs, 20 of 20 in my test</td><td>32.7 GB</td><td>127 of 160</td></tr>
+<tr><td><a href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B">V AI full model</a></td><td>Training it further</td><td>Full size</td><td></td></tr>
+</table></div>
+<p>The base model, Qwen 4 35B, solved 122 of 160 in the same test. Each model page on Hugging Face has the full test results, the training details and the commands.</p>
+
+<h2>How I trained V AI</h2>
+<p>I looked for coding and bug-fixing tasks that the base model solved only one to three times out of four. Those are the tasks where training can help the most. I kept only the answers that passed the tests, and I added tool tasks with several steps. In the end I trained V AI on <strong>474 checked examples</strong>, on one PC at home.</p>
+
+<h2>How V AI Lite became 2-bit</h2>
+<p>An AI model is made of billions of numbers called weights. BitNet models use only three values for a weight: −1, 0 and +1. That is called <strong>ternary</strong>. I trained V AI's experts that way first. Then I added a fourth value, +2. All four values fit in 2 bits, and the model stays closer to the original.</p>
+<img class="pic" src="two-bit.webp" width="1300" loading="lazy" alt="How a weight becomes 2-bit: the ternary values -1, 0 and +1, plus a fourth value, +2">
+<p>V AI has 10,240 small experts inside. Each one learned to do its job again with only 2 bits, and the full V AI was the teacher. It took 7 hours for all 40 layers. After the training, V AI Lite picks the same next word as V AI 4-bit 91.3% of the time. Plain ternary without the training was at 85.3%.</p>
+<img class="pic" src="what-shrank.webp" width="1300" loading="lazy" alt="What was made smaller: V AI 4-bit is 32.7 GB, V AI Lite is 17.9 GB and V AI Mini is 15.0 GB">
+
+<h2>Results</h2>
+<img class="pic" src="results.webp" width="1300" loading="lazy" alt="V AI Lite next to the other V AI versions: download size, writing speed, coding tasks solved and reading speed">
+<p>These are my own tests on one PC. Your speed will be different, and I would love to know it. You can post it in the Community tab on the model page.</p>
+
+<h2>How to run it</h2>
+<p>Download the model file, get <a href="https://github.com/ggml-org/llama.cpp/releases">llama.cpp</a> (build b13043 or newer), open a terminal in the same folder and run:</p>
+<pre><code>llama-server -m V-AI-Lite-35B-A3B-Q2_0.gguf --jinja --port 8080</code></pre>
+<p>Then open <code>http://localhost:8080</code> in your browser. It also works in LM Studio, and in OpenCode through the same server.</p>
+
+<h2>Questions</h2>
+<h3>Is there a BitNet or ternary version of Qwen 4 35B?</h3>
+<p>V AI Lite and V AI Mini are the closest I have made. They are trained 2-bit hybrids: the experts use the three ternary values from BitNet plus a fourth one. They are built on V AI, which is built on Qwen 4 35B.</p>
+<h3>Why does Hugging Face show 56B for a 35B model?</h3>
+<p>Hugging Face also counts the big word table. Qwen 4 35B files show the same number. The model itself has 35B parameters, and about 3B are active for each word.</p>
+<h3>Is V AI free?</h3>
+<p>Yes. It has the Apache 2.0 licence, for personal and commercial use.</p>
+
+<h2>Who is Vikramjit Sarkar?</h2>
+<div class="me"><img src="../portrait_arms.webp" width="340" loading="lazy" alt="Vikramjit Sarkar (Bikramjit Sarkar), creator of V AI">
+<div><p>Vikramjit Sarkar, also written Bikramjit Sarkar, is a software developer from Kolkata, India, and the creator of V AI, V AI Lite, V AI Mini and Vikram-MTP. Vikramjit also builds apps, games and software, and makes videos about AI on YouTube as IamVikramjit.</p>
+<p><a href="https://www.youtube.com/@IamVikramjit">YouTube</a> &nbsp; <a href="https://huggingface.co/bikramjitsarkar">Hugging Face</a> &nbsp; <a href="https://github.com/VikramjitSarkar">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/bikramjit-sarkar-38b497265">LinkedIn</a> &nbsp; <a href="https://x.com/VikramjitSarkar">X</a></p></div></div>
+</main>
+<footer>V AI is fine-tuned from <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a> by the Qwen team (Apache 2.0) and runs on <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>. Some training and test tasks come from <a href="https://huggingface.co/datasets/google-research-datasets/mbpp">MBPP</a> (CC BY 4.0). The 2-bit idea comes from Microsoft's BitNet research.</footer>
+</body>
+</html>
